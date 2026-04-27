@@ -1,0 +1,172 @@
+/* IBM Carbon Design System — stylesheet */
+
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap");
+
+/* Carbon Design Tokens */
+:root {
+  --cds-background: #ffffff;
+  --cds-layer-01: #f4f4f4;
+  --cds-border-subtle-01: #e0e0e0;
+  --cds-border-strong-01: #8d8d8d;
+  --cds-text-primary: #161616;
+  --cds-text-secondary: #525252;
+  --cds-text-placeholder: #a8a8a8;
+  --cds-interactive: #0f62fe;
+  --cds-spacing-01: 2px;
+  --cds-spacing-02: 4px;
+  --cds-spacing-03: 8px;
+  --cds-spacing-04: 12px;
+  --cds-spacing-05: 16px;
+  --cds-spacing-06: 24px;
+  --cds-spacing-07: 32px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  font-size: 1rem; /* Carbon: $body-01 — 16px/1.5 */
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--cds-text-primary);
+  background: var(--cds-background);
+  margin: var(--cds-spacing-06); /* 24px */
+  padding: 0;
+}
+
+/* Carbon Productive Type Scale */
+h1 {
+  margin-top: 0;
+  margin-bottom: var(--cds-spacing-05);
+  font-size: 2.625rem; /* $heading-06 — 42px */
+  font-weight: 300;
+  line-height: 1.199;
+  letter-spacing: 0;
+  color: var(--cds-text-primary);
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: var(--cds-spacing-05);
+  font-size: 2rem; /* $heading-05 — 32px */
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: 0;
+  color: var(--cds-text-primary);
+}
+
+h3 {
+  margin-top: 0;
+  margin-bottom: var(--cds-spacing-04);
+  font-size: 1.5rem; /* $heading-04 — 24px */
+  font-weight: 400;
+  line-height: 1.334;
+  letter-spacing: 0;
+  color: var(--cds-text-primary);
+}
+
+h4 {
+  margin-top: 0;
+  margin-bottom: var(--cds-spacing-03);
+  font-size: 1.25rem; /* $heading-03 — 20px */
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0;
+  color: var(--cds-text-primary);
+}
+
+h5 {
+  margin-top: 0;
+  margin-bottom: var(--cds-spacing-03);
+  font-size: 1rem; /* $heading-02 — 16px */
+  font-weight: 600;
+  line-height: 1.375;
+  letter-spacing: 0;
+  color: var(--cds-text-primary);
+}
+
+h6 {
+  margin-top: 0;
+  margin-bottom: var(--cds-spacing-03);
+  font-size: 0.875rem; /* $heading-01 — 14px */
+  font-weight: 600;
+  line-height: 1.429;
+  letter-spacing: 0.16px;
+  color: var(--cds-text-primary);
+}
+
+code {
+  font-family: "IBM Plex Mono", "Menlo", "Courier New", monospace;
+  font-size: 0.875rem; /* Carbon: $code-01 — 14px */
+  font-weight: 400;
+  line-height: 1.429;
+  letter-spacing: 0.32px;
+  background: var(--cds-layer-01);
+  padding: var(--cds-spacing-01) var(--cds-spacing-02);
+  border: 1px solid var(--cds-border-subtle-01);
+}
+
+ul {
+  padding-inline-start: var(--cds-spacing-05); /* 16px */
+  margin-bottom: var(--cds-spacing-05);
+}
+
+ul li {
+  margin-bottom: var(--cds-spacing-02);
+  line-height: 1.5;
+}
+
+/* Game board — Carbon tile/layer treatment */
+.square {
+  background: var(--cds-background);
+  border: 1px solid var(--cds-border-strong-01);
+  float: left;
+  font-size: 1.25rem; /* 20px — Carbon $heading-03 scale */
+  font-weight: 600;
+  font-family: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  line-height: 40px;
+  height: 40px; /* Carbon 8px grid: 5 units */
+  width: 40px;
+  margin-right: -1px;
+  margin-top: -1px;
+  padding: 0;
+  text-align: center;
+  color: var(--cds-text-primary);
+  cursor: pointer;
+  transition: background 70ms cubic-bezier(0, 0, 0.38, 0.9); /* Carbon easing */
+}
+
+.square:hover {
+  background: var(--cds-layer-01);
+}
+
+.board-row::after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+/* Carbon $label-01 */
+.status {
+  margin-bottom: var(--cds-spacing-05); /* 16px */
+  font-size: 0.75rem; /* 12px */
+  font-weight: 400;
+  line-height: 1.334;
+  letter-spacing: 0.32px;
+  color: var(--cds-text-secondary);
+  text-transform: uppercase;
+}
+
+.game {
+  display: flex;
+  flex-direction: row;
+  gap: var(--cds-spacing-06); /* 24px — Carbon 8px grid */
+}
+
+.game-info {
+  font-size: 0.875rem;
+  color: var(--cds-text-secondary);
+  line-height: 1.429;
+}
